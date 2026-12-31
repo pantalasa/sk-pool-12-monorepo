@@ -1,0 +1,12 @@
+name: lunar-e2e-eng1672-59161c9c8
+on:
+  push:
+    branches: ["e2e"]
+    paths:
+      - compliance/eng-1672-59161c9c8.txt
+jobs:
+  hold-open:
+    runs-on: localdev-e2e-test-52974228469-1-github-8-e2e
+    steps:
+      - name: Keep the workflow incomplete during the release check
+        run: sleep 300
